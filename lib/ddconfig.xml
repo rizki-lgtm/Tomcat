@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ddappconfig>
+    <hash value="552aac127ae586ef612089311c21f34f"/>
+    <users/>
+    <licenseserverurl value=""/>
+    <invalidlicensetimer value=""/>
+    <licensechecktimeout value="0"/>
+    <proxy>
+        <useproxy value="false"/>
+        <proxyhost value=""/>
+        <proxyport value=""/>
+        <nonproxyhosts value=""/>
+        <secureuseproxy value="false"/>
+        <secureproxyhost value=""/>
+        <secureproxyport value=""/>
+        <securenonproxyhosts value=""/>
+        <securefetchport value=""/>
+    </proxy>
+    <iccommonconfig>
+        <traceverbosity value="3"/>
+    </iccommonconfig>
+    <icconfig>
+        <enablevoxconnector value="true"/>
+        <defaulttimeout value="4000"/>
+        <ichost hostaddress="localhost" name="VOX" port="3000" type="voxtoicc">
+            <extension value="0"/>
+        </ichost>
+    </icconfig>
+    <icvrusmconfig>
+        <enablevoxconnector value="true"/>
+        <usehttpvox value="false"/>
+        <defaulttimeout value="4000"/>
+        <showpings value="false"/>
+        <pingtimeout value="0"/>
+        <poolsize value="0"/>
+        <ichost hostaddress="localhost" name="VRUSM" port="3001" secure=""/>
+    </icvrusmconfig>
+    <cticonfig>
+        <timeout value="4000"/>
+        <traceverbosity value="3"/>
+    </cticonfig>
+    <irconfig/>
+    <certificateInfo>
+        <useExternal value="false"/>
+        <keystore value="C:\IVR\AOD8.1.2.1201\AOD-8.1.2\apache-tomcat-8.5.23\lib\trusted_weblm_certs.jks"/>
+        <password value="EKMe49TTioeLn8+iU0612g=="/>
+        <certificateWarning value="60"/>
+        <extendednamecheck value="false"/>
+    </certificateInfo>
+    <applications/>
+</ddappconfig>
